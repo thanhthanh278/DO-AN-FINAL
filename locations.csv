@@ -1,0 +1,1001 @@
+location_id,city,district,region_score
+1,Haiphong,Ngo Quyen,1.405524792
+2,Can Tho,Binh Thuy,1.272622727
+3,Danang,Cam Le,0.764895447
+4,Can Tho,O Mon,1.145289838
+5,Can Tho,Ninh Kieu,1.095750728
+6,HCMC,District 5,0.901187914
+7,Danang,Ngu Hanh Son,0.866956079
+8,Danang,Lien Chieu,0.843560475
+9,Danang,Ngu Hanh Son,1.117155783
+10,Can Tho,Binh Thuy,0.942409936
+11,Haiphong,Le Chan,1.331863113
+12,Danang,Thanh Khe,1.169602616
+13,Can Tho,Binh Thuy,0.569931606
+14,HCMC,District 8,1.140168224
+15,Haiphong,Hai An,0.771147437
+16,HCMC,District 11,1.092811992
+17,Haiphong,Hai An,1.180131931
+18,Can Tho,Binh Thuy,0.730829189
+19,Hanoi,District 5,0.956858645
+20,Haiphong,Do Son,0.690324863
+21,HCMC,District 4,0.552338876
+22,Can Tho,Cai Rang,0.878476423
+23,Haiphong,Hai An,0.862944272
+24,Hanoi,District 8,1.495480491
+25,Hanoi,Binh Thanh,0.946352351
+26,Danang,Cam Le,0.833569549
+27,Danang,Thanh Khe,1.080475007
+28,HCMC,District 9,0.588767394
+29,Haiphong,Le Chan,1.461665736
+30,Haiphong,Duong Kinh,1.134960046
+31,Danang,Thanh Khe,1.25483782
+32,Haiphong,Hai An,0.670477938
+33,Haiphong,Do Son,0.909477853
+34,Hanoi,District 11,0.922689113
+35,Danang,Hai Chau,1.321806444
+36,Can Tho,Thot Not,0.50123668
+37,Danang,Son Tra,0.800853108
+38,Can Tho,Cai Rang,1.481236374
+39,Hanoi,District 2,0.974886544
+40,HCMC,Go Vap,0.88252628
+41,Haiphong,Duong Kinh,0.619829002
+42,Hanoi,District 12,1.474164629
+43,Haiphong,Hong Bang,0.520026356
+44,HCMC,District 7,1.237180225
+45,HCMC,Nha Be,1.268599805
+46,Hanoi,District 6,0.743656716
+47,HCMC,District 1,1.171558444
+48,Can Tho,Ninh Kieu,0.592929144
+49,HCMC,District 11,0.757047266
+50,Haiphong,Le Chan,1.287901988
+51,Haiphong,Ngo Quyen,1.364686192
+52,Haiphong,Do Son,1.108486413
+53,Haiphong,Do Son,1.006838432
+54,Can Tho,Cai Rang,0.659304021
+55,Danang,Hai Chau,0.563109033
+56,Hanoi,Go Vap,0.617649028
+57,Haiphong,Kien An,0.7273573
+58,HCMC,District 8,0.841674502
+59,Haiphong,Ngo Quyen,0.880909526
+60,HCMC,District 7,0.846321769
+61,HCMC,District 1,0.739055332
+62,Haiphong,Hong Bang,1.009724247
+63,Can Tho,Binh Thuy,1.325286108
+64,HCMC,Binh Tan,0.779703538
+65,HCMC,Go Vap,1.442387019
+66,Haiphong,Le Chan,1.373336662
+67,HCMC,Phu Nhuan,0.661764211
+68,HCMC,District 8,1.286275957
+69,Haiphong,Do Son,1.074587382
+70,Haiphong,Duong Kinh,1.066575362
+71,Hanoi,District 1,0.891042763
+72,Can Tho,Binh Thuy,1.001152999
+73,Can Tho,Thot Not,0.897178777
+74,HCMC,Binh Thanh,1.039732619
+75,Can Tho,Cai Rang,1.127950053
+76,HCMC,District 2,1.174303806
+77,Hanoi,Go Vap,1.032481193
+78,Haiphong,Le Chan,1.221422067
+79,Haiphong,Hong Bang,0.641278049
+80,Haiphong,Kien An,0.711982491
+81,Can Tho,Ninh Kieu,1.318735004
+82,Hanoi,District 1,0.822527978
+83,Can Tho,Thot Not,0.522893825
+84,Can Tho,Thot Not,0.65379115
+85,Hanoi,District 3,0.723614434
+86,Hanoi,District 10,1.457322888
+87,Hanoi,District 10,1.073041429
+88,Hanoi,Binh Tan,1.43273074
+89,Haiphong,Do Son,1.07516335
+90,Danang,Hai Chau,0.97935444
+91,Danang,Cam Le,0.813727691
+92,Hanoi,Thu Duc,1.106370944
+93,Danang,Ngu Hanh Son,0.639198025
+94,Danang,Son Tra,1.398261627
+95,Hanoi,District 1,1.329332405
+96,Danang,Hai Chau,0.817531448
+97,Can Tho,Ninh Kieu,1.452797528
+98,HCMC,Binh Thanh,1.325200767
+99,HCMC,District 5,1.166306886
+100,Hanoi,District 3,0.621761911
+101,Haiphong,Hong Bang,0.978234023
+102,Hanoi,District 1,1.006107555
+103,Haiphong,Kien An,0.732551358
+104,HCMC,District 8,0.579965394
+105,Hanoi,District 2,1.27672363
+106,Can Tho,Binh Thuy,0.622035052
+107,Danang,Cam Le,1.094290751
+108,Haiphong,Hai An,1.436449174
+109,Danang,Ngu Hanh Son,1.376105193
+110,Danang,Hai Chau,0.777752624
+111,Hanoi,District 4,1.351448638
+112,Danang,Ngu Hanh Son,0.500332506
+113,Can Tho,Ninh Kieu,0.51768781
+114,Danang,Lien Chieu,1.102553164
+115,Hanoi,Phu Nhuan,0.864798219
+116,Can Tho,Binh Thuy,0.886460841
+117,HCMC,District 7,1.064441091
+118,Danang,Lien Chieu,0.691782456
+119,Hanoi,District 7,0.711755351
+120,HCMC,District 1,0.984601587
+121,HCMC,Binh Tan,1.254253544
+122,Haiphong,Duong Kinh,1.119497751
+123,Can Tho,Thot Not,0.797355048
+124,Danang,Son Tra,0.930337178
+125,Hanoi,Thu Duc,0.670664759
+126,Haiphong,Do Son,0.574629814
+127,Can Tho,Ninh Kieu,1.282696041
+128,Haiphong,Hong Bang,0.765387409
+129,Can Tho,Cai Rang,0.677766388
+130,Can Tho,Thot Not,1.191618056
+131,Danang,Thanh Khe,1.118051674
+132,Can Tho,Thot Not,1.133189626
+133,Haiphong,Ngo Quyen,0.728894605
+134,Can Tho,Ninh Kieu,0.732645539
+135,Danang,Hai Chau,0.72080263
+136,Danang,Son Tra,0.673752596
+137,Haiphong,Ngo Quyen,1.155723673
+138,HCMC,District 5,1.348015885
+139,HCMC,District 6,1.22431747
+140,Can Tho,Binh Thuy,1.292093634
+141,Hanoi,District 2,0.904798429
+142,Can Tho,Cai Rang,1.154075795
+143,Haiphong,Hai An,0.85423624
+144,Haiphong,Duong Kinh,1.025504622
+145,Haiphong,Le Chan,0.981634847
+146,Haiphong,Duong Kinh,0.676887145
+147,Haiphong,Hai An,0.88707876
+148,Danang,Lien Chieu,1.463822275
+149,HCMC,Go Vap,0.748580258
+150,Haiphong,Kien An,0.633803736
+151,Hanoi,Binh Tan,0.918580622
+152,Hanoi,Go Vap,1.290337736
+153,Hanoi,Tan Phu,1.08214823
+154,Hanoi,District 9,1.180974827
+155,Danang,Hai Chau,0.689694848
+156,Hanoi,District 2,1.118948193
+157,Haiphong,Kien An,0.823500395
+158,Can Tho,Thot Not,1.334303366
+159,Hanoi,District 9,1.129298806
+160,Danang,Lien Chieu,0.698856278
+161,Danang,Cam Le,0.56461668
+162,Hanoi,District 4,0.542633209
+163,Can Tho,Binh Thuy,0.871408568
+164,Hanoi,District 2,0.765851137
+165,Danang,Ngu Hanh Son,1.146090123
+166,HCMC,District 11,0.999333835
+167,Haiphong,Kien An,0.766019278
+168,Danang,Hai Chau,0.649237778
+169,Hanoi,District 10,0.627199763
+170,Haiphong,Hai An,1.364660392
+171,Hanoi,District 9,0.743477968
+172,Hanoi,District 6,1.151710648
+173,HCMC,District 2,1.310685928
+174,Haiphong,Ngo Quyen,1.114081311
+175,Haiphong,Hai An,1.359565232
+176,HCMC,District 6,0.892393722
+177,Danang,Lien Chieu,1.456222191
+178,Hanoi,District 10,0.633145004
+179,Can Tho,Thot Not,0.60214953
+180,Hanoi,District 8,1.158692146
+181,Hanoi,District 2,1.442831141
+182,Danang,Hai Chau,1.308883462
+183,Hanoi,Tan Binh,0.576416859
+184,HCMC,District 7,0.779367714
+185,HCMC,District 10,1.430318885
+186,Haiphong,Duong Kinh,0.753058433
+187,Can Tho,Binh Thuy,1.281170424
+188,Hanoi,Tan Phu,1.325132196
+189,Hanoi,District 2,0.995452103
+190,Danang,Ngu Hanh Son,0.88634891
+191,HCMC,District 1,0.950124432
+192,Can Tho,Cai Rang,0.726964694
+193,Haiphong,Ngo Quyen,1.389390916
+194,HCMC,Binh Tan,0.950619657
+195,Haiphong,Ngo Quyen,1.38245944
+196,Danang,Cam Le,0.60569348
+197,Danang,Cam Le,1.488275271
+198,Hanoi,District 4,0.943273087
+199,Can Tho,Binh Thuy,0.54783082
+200,Haiphong,Do Son,0.538021848
+201,HCMC,District 8,1.246207257
+202,Danang,Hai Chau,1.159035534
+203,Hanoi,District 2,1.302130558
+204,Hanoi,Binh Thanh,0.605367534
+205,Haiphong,Do Son,0.535570867
+206,Danang,Thanh Khe,1.008579289
+207,Can Tho,Cai Rang,0.887595231
+208,Danang,Son Tra,0.961946937
+209,Haiphong,Do Son,1.491588409
+210,Haiphong,Duong Kinh,1.470749958
+211,Danang,Son Tra,1.44231539
+212,Haiphong,Kien An,1.283842677
+213,Danang,Cam Le,0.85484136
+214,HCMC,Go Vap,0.91213093
+215,Danang,Son Tra,1.049616044
+216,Danang,Ngu Hanh Son,1.330534456
+217,Haiphong,Kien An,0.568712833
+218,Haiphong,Hai An,0.924296886
+219,Hanoi,District 2,0.582617663
+220,Hanoi,District 9,1.014657587
+221,HCMC,District 9,1.398900824
+222,Hanoi,District 8,1.282484925
+223,Danang,Lien Chieu,0.727842418
+224,Haiphong,Hong Bang,1.47599085
+225,Hanoi,District 11,1.167350398
+226,Hanoi,District 8,0.510427699
+227,HCMC,District 10,0.755413485
+228,HCMC,District 7,0.7607133
+229,Danang,Hai Chau,0.569254306
+230,Haiphong,Hai An,1.459826518
+231,HCMC,Thu Duc,0.978255295
+232,Hanoi,District 5,1.395814597
+233,Haiphong,Kien An,0.822215503
+234,Haiphong,Ngo Quyen,0.62523357
+235,Hanoi,Binh Tan,0.97433611
+236,HCMC,District 6,0.613956635
+237,Hanoi,District 2,0.986015503
+238,Haiphong,Hong Bang,1.420297181
+239,Can Tho,Binh Thuy,1.020768142
+240,Can Tho,Thot Not,1.116499727
+241,Danang,Cam Le,0.656638437
+242,Hanoi,Go Vap,0.543735626
+243,Hanoi,Go Vap,0.610807962
+244,Danang,Lien Chieu,1.098531576
+245,Danang,Thanh Khe,0.595011699
+246,Danang,Son Tra,0.87599289
+247,Haiphong,Do Son,1.05009194
+248,Hanoi,Phu Nhuan,0.888652799
+249,Haiphong,Hai An,0.663683801
+250,Danang,Hai Chau,0.773791308
+251,Hanoi,Go Vap,1.428317533
+252,Haiphong,Duong Kinh,1.175982276
+253,Haiphong,Le Chan,0.996047839
+254,Danang,Cam Le,0.51271489
+255,Hanoi,District 8,1.4924154
+256,Danang,Thanh Khe,1.171454935
+257,Hanoi,District 12,0.816922477
+258,Can Tho,Cai Rang,1.37926866
+259,HCMC,District 9,0.75843162
+260,HCMC,Tan Binh,1.044016579
+261,HCMC,Binh Thanh,1.136070764
+262,Danang,Cam Le,0.721063371
+263,Can Tho,Binh Thuy,1.478397279
+264,Hanoi,District 7,1.248191906
+265,Haiphong,Kien An,1.057813226
+266,Hanoi,District 7,0.680594598
+267,Haiphong,Le Chan,0.553858207
+268,Hanoi,Binh Thanh,0.820059833
+269,Can Tho,Binh Thuy,1.253187336
+270,Haiphong,Hai An,0.769331298
+271,Danang,Son Tra,1.03955622
+272,Hanoi,Phu Nhuan,1.227947177
+273,Hanoi,District 8,0.607943715
+274,Haiphong,Kien An,1.185298016
+275,Danang,Hai Chau,0.591870888
+276,Danang,Ngu Hanh Son,1.465129742
+277,Can Tho,O Mon,0.98839413
+278,Danang,Lien Chieu,0.650676108
+279,Danang,Ngu Hanh Son,0.842383636
+280,Danang,Son Tra,0.913416449
+281,HCMC,District 7,1.258185011
+282,Can Tho,O Mon,1.243423786
+283,Hanoi,Tan Phu,1.111940505
+284,Haiphong,Hai An,0.605930713
+285,Hanoi,District 12,0.651569372
+286,Can Tho,Binh Thuy,0.593756921
+287,Haiphong,Le Chan,1.077172783
+288,Can Tho,O Mon,1.377138442
+289,Danang,Hai Chau,0.933800512
+290,Haiphong,Le Chan,0.660848174
+291,Danang,Son Tra,1.058042325
+292,Hanoi,District 12,1.311752217
+293,Hanoi,District 7,1.241712062
+294,Haiphong,Do Son,1.38145078
+295,Haiphong,Do Son,0.777902097
+296,Can Tho,Thot Not,0.693953867
+297,Can Tho,Thot Not,1.379816486
+298,Danang,Thanh Khe,1.157560313
+299,Haiphong,Hai An,0.81092893
+300,Hanoi,Phu Nhuan,1.242348051
+301,Can Tho,Binh Thuy,1.315118384
+302,Can Tho,Ninh Kieu,1.11497824
+303,Hanoi,District 12,1.18788411
+304,Can Tho,Thot Not,0.875259904
+305,Danang,Lien Chieu,1.038695667
+306,Haiphong,Do Son,1.024159171
+307,Hanoi,District 2,1.348047791
+308,Haiphong,Kien An,1.33996398
+309,Can Tho,Binh Thuy,1.332680469
+310,Can Tho,Cai Rang,0.511031614
+311,Hanoi,District 3,1.249545484
+312,Danang,Lien Chieu,1.25867639
+313,HCMC,Tan Phu,1.178378823
+314,Hanoi,Nha Be,1.256264658
+315,HCMC,Go Vap,1.341970371
+316,HCMC,District 12,0.970319054
+317,Danang,Thanh Khe,1.002050213
+318,HCMC,District 12,0.624714057
+319,HCMC,Binh Thanh,0.885375883
+320,Danang,Hai Chau,1.14336518
+321,HCMC,District 7,1.280399776
+322,HCMC,Nha Be,0.717209098
+323,HCMC,District 5,0.637822899
+324,Hanoi,District 1,1.163042005
+325,Hanoi,Go Vap,0.501879884
+326,Hanoi,District 3,0.678372584
+327,Danang,Lien Chieu,0.52907138
+328,Can Tho,Ninh Kieu,0.666885118
+329,HCMC,Thu Duc,0.68131928
+330,HCMC,District 4,0.887673595
+331,Danang,Cam Le,0.902327125
+332,HCMC,District 5,1.374262471
+333,Hanoi,Phu Nhuan,1.010109712
+334,Can Tho,Thot Not,1.223404766
+335,Haiphong,Hong Bang,0.604137358
+336,HCMC,Binh Thanh,0.725438755
+337,Hanoi,District 9,1.202943441
+338,Haiphong,Hai An,0.55280396
+339,Can Tho,Binh Thuy,0.986597662
+340,Haiphong,Kien An,1.099368966
+341,Hanoi,District 12,1.102145644
+342,Haiphong,Duong Kinh,0.522932811
+343,Danang,Cam Le,0.822108004
+344,Haiphong,Kien An,1.136490651
+345,HCMC,District 6,0.648999736
+346,HCMC,District 7,1.195415648
+347,Danang,Lien Chieu,1.245925209
+348,Hanoi,District 11,1.48196919
+349,HCMC,Tan Binh,0.709841995
+350,Can Tho,Cai Rang,1.325130668
+351,HCMC,District 7,1.020296577
+352,HCMC,Nha Be,0.873462596
+353,Hanoi,District 4,0.622376757
+354,Haiphong,Kien An,1.235505606
+355,HCMC,Nha Be,0.735857599
+356,Danang,Hai Chau,0.871422002
+357,Haiphong,Le Chan,0.562542227
+358,Can Tho,O Mon,1.301366916
+359,Hanoi,District 10,1.266588524
+360,Can Tho,Binh Thuy,1.23361583
+361,Haiphong,Le Chan,0.79944351
+362,Haiphong,Ngo Quyen,0.673480074
+363,Haiphong,Ngo Quyen,1.137553264
+364,Can Tho,Cai Rang,0.996166384
+365,Haiphong,Do Son,0.678252467
+366,Can Tho,O Mon,1.185911271
+367,Haiphong,Kien An,1.491126432
+368,Danang,Cam Le,1.247219588
+369,Haiphong,Kien An,1.239986387
+370,Can Tho,Cai Rang,1.450312753
+371,HCMC,District 3,0.702936368
+372,Haiphong,Do Son,1.065549965
+373,HCMC,Go Vap,1.479646715
+374,Danang,Son Tra,0.665294111
+375,Hanoi,District 3,1.200251959
+376,Danang,Thanh Khe,1.085810146
+377,Haiphong,Do Son,1.086479092
+378,HCMC,Go Vap,1.197670628
+379,HCMC,District 3,1.429616923
+380,Can Tho,Binh Thuy,1.28258194
+381,HCMC,District 6,0.556136103
+382,Can Tho,Cai Rang,1.35272802
+383,Hanoi,Binh Thanh,0.72554133
+384,Haiphong,Do Son,0.876914165
+385,Can Tho,O Mon,0.961732814
+386,Hanoi,Tan Phu,0.980906001
+387,HCMC,District 5,0.935180399
+388,HCMC,District 2,1.437353294
+389,Hanoi,District 11,1.206019008
+390,HCMC,District 9,1.131170646
+391,Hanoi,District 3,0.549842028
+392,Can Tho,Binh Thuy,1.40391333
+393,Can Tho,Cai Rang,1.409390192
+394,Hanoi,District 2,1.280213063
+395,Can Tho,Thot Not,0.507029204
+396,Can Tho,Cai Rang,0.557280251
+397,Can Tho,Binh Thuy,0.725223702
+398,Danang,Cam Le,0.631349408
+399,Haiphong,Hong Bang,0.89883603
+400,HCMC,District 5,1.422623058
+401,Danang,Ngu Hanh Son,0.972060434
+402,Can Tho,Cai Rang,0.513402626
+403,Hanoi,Binh Thanh,0.78274569
+404,Can Tho,Ninh Kieu,0.544594908
+405,Haiphong,Hong Bang,0.536287623
+406,Can Tho,O Mon,0.775719853
+407,Hanoi,Phu Nhuan,0.775612339
+408,Haiphong,Kien An,1.287126603
+409,Can Tho,Ninh Kieu,1.474834653
+410,Haiphong,Le Chan,0.871207094
+411,HCMC,Phu Nhuan,0.928886879
+412,HCMC,Tan Binh,1.344789436
+413,Can Tho,Binh Thuy,0.76813902
+414,Haiphong,Duong Kinh,0.656381804
+415,Hanoi,Go Vap,1.353089623
+416,Can Tho,Ninh Kieu,0.546500586
+417,HCMC,District 8,1.11969944
+418,HCMC,Tan Binh,1.061992847
+419,Can Tho,Ninh Kieu,0.845920448
+420,Haiphong,Kien An,0.815189521
+421,HCMC,District 8,1.271857726
+422,Haiphong,Hong Bang,0.586424611
+423,HCMC,District 8,0.736784309
+424,HCMC,Tan Binh,1.232448732
+425,Danang,Lien Chieu,1.048320584
+426,HCMC,District 1,0.627988209
+427,Hanoi,District 6,1.382135614
+428,Can Tho,Binh Thuy,0.893447847
+429,Can Tho,Ninh Kieu,1.327868375
+430,Haiphong,Hai An,1.287713016
+431,HCMC,District 1,1.124425446
+432,Hanoi,Phu Nhuan,0.994481131
+433,Haiphong,Duong Kinh,1.47955084
+434,Danang,Lien Chieu,0.644965072
+435,Haiphong,Le Chan,1.225155728
+436,Haiphong,Kien An,0.691190701
+437,HCMC,District 10,0.838263105
+438,Danang,Son Tra,0.808698743
+439,Haiphong,Hong Bang,1.447035988
+440,Hanoi,District 7,1.467356178
+441,Hanoi,District 5,0.683015444
+442,Can Tho,O Mon,0.52203516
+443,Danang,Cam Le,1.22000804
+444,Danang,Son Tra,0.917989934
+445,Can Tho,Thot Not,0.588840245
+446,Haiphong,Hong Bang,1.183754106
+447,Danang,Lien Chieu,1.045105528
+448,Hanoi,District 7,1.480516822
+449,Hanoi,Thu Duc,0.727409496
+450,HCMC,District 4,0.903977876
+451,Danang,Thanh Khe,1.042545803
+452,Haiphong,Duong Kinh,1.291699988
+453,Can Tho,Binh Thuy,1.048838657
+454,Can Tho,Binh Thuy,1.112900161
+455,Haiphong,Do Son,0.726147052
+456,HCMC,District 2,1.346918728
+457,Can Tho,O Mon,0.928630547
+458,Danang,Cam Le,0.640959628
+459,HCMC,Go Vap,1.164187915
+460,Danang,Son Tra,0.716090453
+461,Hanoi,Go Vap,0.59756251
+462,HCMC,District 8,1.361986908
+463,Can Tho,Binh Thuy,0.960162264
+464,HCMC,Tan Binh,1.249283713
+465,HCMC,District 3,0.79058756
+466,HCMC,Phu Nhuan,1.286970135
+467,HCMC,District 6,0.611935927
+468,Danang,Hai Chau,0.855973374
+469,Hanoi,District 7,1.478061818
+470,Haiphong,Hong Bang,1.293989716
+471,HCMC,District 9,0.99725593
+472,Can Tho,O Mon,0.839777472
+473,HCMC,Binh Thanh,1.3721357
+474,Can Tho,Thot Not,1.044847759
+475,Danang,Lien Chieu,1.258425018
+476,Can Tho,Ninh Kieu,1.25410768
+477,Haiphong,Le Chan,0.517945679
+478,Hanoi,Thu Duc,0.626253783
+479,Can Tho,Thot Not,1.159629366
+480,Can Tho,O Mon,0.661619811
+481,Hanoi,District 12,0.755493345
+482,Haiphong,Le Chan,1.446637954
+483,HCMC,District 10,1.060182258
+484,Can Tho,Binh Thuy,1.250729507
+485,Hanoi,Thu Duc,1.057980739
+486,Danang,Son Tra,1.052513615
+487,Hanoi,Tan Phu,0.59415191
+488,Danang,Son Tra,0.843663193
+489,Haiphong,Le Chan,0.782430899
+490,HCMC,District 4,0.890728366
+491,Hanoi,District 3,1.298344188
+492,Can Tho,Thot Not,0.871932668
+493,Haiphong,Kien An,0.951696819
+494,Hanoi,District 7,0.89738139
+495,Can Tho,Cai Rang,0.593407972
+496,Hanoi,District 1,0.941072158
+497,Danang,Cam Le,0.695609273
+498,Hanoi,Binh Thanh,0.686723296
+499,Hanoi,Binh Thanh,0.594036104
+500,Hanoi,Binh Tan,0.856670974
+501,Haiphong,Le Chan,1.257481885
+502,Hanoi,District 2,0.776441691
+503,Can Tho,Ninh Kieu,0.812349102
+504,Danang,Hai Chau,1.142674658
+505,Danang,Thanh Khe,0.695840813
+506,Hanoi,Go Vap,1.39695793
+507,Haiphong,Kien An,1.020190523
+508,Haiphong,Le Chan,0.94760294
+509,Can Tho,Cai Rang,1.057820192
+510,Hanoi,District 7,0.666034313
+511,Danang,Hai Chau,1.113473139
+512,Haiphong,Hong Bang,0.863100737
+513,Hanoi,Nha Be,1.397186341
+514,Haiphong,Do Son,0.668854207
+515,Haiphong,Ngo Quyen,1.007051104
+516,Danang,Thanh Khe,1.098112629
+517,HCMC,Nha Be,0.533383602
+518,Can Tho,Binh Thuy,0.863693125
+519,Can Tho,O Mon,1.232635235
+520,Danang,Hai Chau,1.320377507
+521,Haiphong,Hai An,0.813161995
+522,Hanoi,Binh Thanh,1.298593272
+523,Haiphong,Le Chan,1.467755877
+524,Danang,Hai Chau,1.356873936
+525,Can Tho,O Mon,0.617643988
+526,Haiphong,Hai An,1.239730332
+527,Can Tho,O Mon,0.819666832
+528,Hanoi,District 5,1.488415989
+529,Can Tho,Cai Rang,0.985358983
+530,Can Tho,Cai Rang,0.622433898
+531,HCMC,District 6,1.225185548
+532,HCMC,Binh Thanh,0.823011198
+533,HCMC,District 2,1.497078157
+534,Can Tho,Ninh Kieu,1.479782458
+535,Danang,Thanh Khe,1.156134018
+536,Can Tho,Thot Not,0.629826449
+537,Danang,Ngu Hanh Son,1.186860998
+538,Danang,Ngu Hanh Son,0.593030486
+539,HCMC,District 12,0.529364159
+540,Haiphong,Hong Bang,1.322958446
+541,Hanoi,District 8,0.709752948
+542,HCMC,Tan Phu,0.879027126
+543,HCMC,Go Vap,1.47345739
+544,Haiphong,Hai An,0.836840502
+545,Hanoi,Binh Thanh,0.796489781
+546,Can Tho,Cai Rang,1.418208
+547,Can Tho,Cai Rang,0.610748445
+548,HCMC,Nha Be,1.25958241
+549,Hanoi,District 7,1.488065567
+550,HCMC,District 3,1.401296011
+551,Danang,Hai Chau,1.151667919
+552,HCMC,District 3,0.814060795
+553,HCMC,Nha Be,0.754321981
+554,Can Tho,Thot Not,1.319255105
+555,Can Tho,Thot Not,1.379821914
+556,Can Tho,Ninh Kieu,1.025434913
+557,Danang,Ngu Hanh Son,0.744339941
+558,Can Tho,Cai Rang,0.612943208
+559,Hanoi,District 12,0.587179468
+560,Haiphong,Do Son,1.219077447
+561,Hanoi,District 4,0.920118728
+562,Hanoi,District 9,1.405359874
+563,Can Tho,O Mon,1.239671301
+564,Haiphong,Duong Kinh,0.691260418
+565,Haiphong,Duong Kinh,1.113777419
+566,Haiphong,Duong Kinh,0.935505454
+567,Danang,Ngu Hanh Son,1.077249731
+568,Can Tho,O Mon,1.238069123
+569,Haiphong,Do Son,1.306195881
+570,Danang,Cam Le,1.343737326
+571,HCMC,Thu Duc,0.753974875
+572,HCMC,Thu Duc,0.5311156
+573,Danang,Ngu Hanh Son,1.239294735
+574,Danang,Ngu Hanh Son,0.606343726
+575,Can Tho,Thot Not,0.814919589
+576,Can Tho,Binh Thuy,0.503817134
+577,HCMC,Tan Binh,1.181669482
+578,Haiphong,Hai An,0.667132011
+579,HCMC,District 6,1.15528241
+580,Haiphong,Kien An,1.491742617
+581,Haiphong,Le Chan,0.572670872
+582,Can Tho,Binh Thuy,0.577078012
+583,Hanoi,Binh Tan,0.840380093
+584,Hanoi,District 9,1.366386514
+585,Danang,Cam Le,0.715529869
+586,Can Tho,Ninh Kieu,0.86037782
+587,Haiphong,Do Son,0.568505407
+588,Hanoi,Binh Thanh,1.263155291
+589,Haiphong,Ngo Quyen,0.908306343
+590,Hanoi,Nha Be,1.259248733
+591,Hanoi,District 1,1.403607844
+592,Hanoi,District 10,0.732763147
+593,Can Tho,Ninh Kieu,1.30739603
+594,HCMC,Thu Duc,0.55909389
+595,Haiphong,Hong Bang,1.398847388
+596,Can Tho,Binh Thuy,1.150768548
+597,Can Tho,O Mon,1.374226724
+598,Can Tho,Thot Not,0.5001884
+599,Can Tho,Thot Not,0.66908107
+600,Can Tho,O Mon,0.889759387
+601,Danang,Lien Chieu,0.879502903
+602,Haiphong,Do Son,0.726730383
+603,Can Tho,Binh Thuy,0.88161194
+604,Haiphong,Le Chan,0.628848712
+605,Danang,Lien Chieu,0.912761129
+606,Danang,Son Tra,1.302354329
+607,Haiphong,Do Son,0.979070063
+608,Hanoi,Tan Phu,0.518000089
+609,HCMC,Thu Duc,0.921444042
+610,Hanoi,Binh Thanh,0.527175016
+611,Hanoi,District 2,1.466243411
+612,Hanoi,District 10,0.627453959
+613,Can Tho,Thot Not,1.207688326
+614,Danang,Son Tra,1.472776323
+615,Hanoi,District 8,1.326039052
+616,Danang,Cam Le,1.199315375
+617,Haiphong,Ngo Quyen,1.33946091
+618,HCMC,District 6,1.481798693
+619,Haiphong,Hong Bang,1.121344497
+620,Haiphong,Hong Bang,1.059184807
+621,Can Tho,Ninh Kieu,1.12823811
+622,HCMC,District 7,1.032675887
+623,Haiphong,Do Son,1.135089106
+624,Haiphong,Le Chan,0.949842208
+625,HCMC,District 12,0.718443183
+626,HCMC,District 8,0.620247227
+627,Haiphong,Kien An,0.568340936
+628,HCMC,Thu Duc,0.763315784
+629,Haiphong,Do Son,0.546123564
+630,Haiphong,Hai An,1.06717078
+631,Can Tho,Thot Not,0.783828447
+632,Hanoi,District 11,1.324534808
+633,Haiphong,Do Son,0.574240873
+634,Danang,Hai Chau,0.726351494
+635,Hanoi,District 4,1.230246147
+636,Hanoi,District 6,1.098808296
+637,Hanoi,District 3,0.564491271
+638,Can Tho,Ninh Kieu,1.377239457
+639,Haiphong,Duong Kinh,1.377261763
+640,Can Tho,Cai Rang,0.830408004
+641,Haiphong,Kien An,0.840405843
+642,Can Tho,O Mon,1.489028358
+643,Can Tho,Binh Thuy,1.126176172
+644,Danang,Son Tra,1.031316521
+645,Can Tho,Cai Rang,1.338152184
+646,HCMC,Tan Binh,0.785290338
+647,Danang,Cam Le,0.929182593
+648,Can Tho,Cai Rang,0.767776675
+649,Hanoi,Tan Phu,1.289160847
+650,HCMC,District 4,1.073349346
+651,HCMC,Tan Binh,1.15882507
+652,HCMC,District 8,0.75230725
+653,Danang,Hai Chau,0.720225301
+654,Can Tho,Ninh Kieu,0.988374629
+655,Can Tho,Binh Thuy,1.237565749
+656,Hanoi,District 6,1.025239758
+657,Hanoi,Thu Duc,0.532645678
+658,HCMC,Binh Tan,1.368551506
+659,Hanoi,District 5,0.564686894
+660,Danang,Thanh Khe,1.455824484
+661,Can Tho,Binh Thuy,0.525141958
+662,HCMC,District 10,1.194450456
+663,Hanoi,Binh Tan,0.582207064
+664,Danang,Son Tra,1.410676579
+665,Danang,Cam Le,0.964433236
+666,Hanoi,District 1,0.637523775
+667,Can Tho,Thot Not,0.8408157
+668,Hanoi,District 12,0.664824675
+669,HCMC,Go Vap,0.670581912
+670,Hanoi,Nha Be,1.44810832
+671,Danang,Son Tra,0.945246112
+672,Hanoi,District 4,1.288802264
+673,Can Tho,Thot Not,1.139605561
+674,Haiphong,Do Son,1.176426362
+675,Hanoi,Thu Duc,0.631693438
+676,Can Tho,O Mon,0.734184447
+677,Can Tho,Thot Not,1.286750335
+678,Danang,Son Tra,1.470766206
+679,Can Tho,O Mon,0.762675643
+680,Can Tho,Thot Not,0.771568765
+681,Can Tho,Cai Rang,0.972897133
+682,Can Tho,Thot Not,1.483840313
+683,HCMC,Binh Thanh,0.768958946
+684,HCMC,District 2,0.90697191
+685,Danang,Son Tra,1.391480016
+686,Hanoi,District 6,0.502921033
+687,Can Tho,O Mon,0.539765965
+688,Hanoi,District 10,1.104071677
+689,Hanoi,Binh Tan,1.407380165
+690,Danang,Ngu Hanh Son,0.73885666
+691,Can Tho,O Mon,0.969641775
+692,Can Tho,Ninh Kieu,0.950465302
+693,Haiphong,Hong Bang,0.972971346
+694,Hanoi,Thu Duc,1.122519696
+695,Hanoi,District 8,0.969743763
+696,HCMC,Binh Thanh,0.947468141
+697,Haiphong,Duong Kinh,0.97428842
+698,HCMC,District 3,1.090867441
+699,HCMC,District 8,1.037007488
+700,HCMC,District 4,1.354135998
+701,Danang,Ngu Hanh Son,0.549496853
+702,Danang,Thanh Khe,1.333317071
+703,HCMC,District 12,1.343924613
+704,Haiphong,Ngo Quyen,0.784908022
+705,Hanoi,Tan Phu,0.962851955
+706,Haiphong,Le Chan,0.938538489
+707,Can Tho,O Mon,0.718509834
+708,Danang,Hai Chau,0.896796847
+709,Hanoi,District 6,0.544387772
+710,Hanoi,Tan Binh,0.777822073
+711,Can Tho,Thot Not,1.316682175
+712,Can Tho,Cai Rang,0.784562302
+713,HCMC,Tan Phu,1.318206669
+714,Danang,Ngu Hanh Son,1.031599465
+715,Danang,Cam Le,1.379862677
+716,Haiphong,Duong Kinh,1.074779554
+717,HCMC,District 7,0.529668223
+718,HCMC,District 6,1.175420208
+719,HCMC,Go Vap,0.544853568
+720,HCMC,District 2,0.950597019
+721,Danang,Ngu Hanh Son,1.429426694
+722,Danang,Ngu Hanh Son,0.665203939
+723,HCMC,District 5,0.889872353
+724,Haiphong,Ngo Quyen,1.229860309
+725,Hanoi,District 8,1.382258556
+726,Hanoi,District 12,1.170943005
+727,Haiphong,Do Son,0.758173254
+728,HCMC,Tan Binh,1.174607853
+729,Danang,Lien Chieu,0.796727641
+730,Hanoi,District 11,1.21842923
+731,Can Tho,Binh Thuy,1.454033128
+732,Can Tho,O Mon,1.221393451
+733,Haiphong,Do Son,1.362880503
+734,HCMC,Phu Nhuan,0.502103843
+735,Hanoi,District 10,1.217572125
+736,HCMC,District 10,1.329587557
+737,Hanoi,District 12,0.540558738
+738,Haiphong,Hai An,1.371597727
+739,Haiphong,Hong Bang,0.756694228
+740,Can Tho,Ninh Kieu,1.165292102
+741,HCMC,Nha Be,1.300354879
+742,Can Tho,Thot Not,1.162664513
+743,HCMC,District 11,0.592284792
+744,Can Tho,Thot Not,1.096321519
+745,Danang,Cam Le,1.049583657
+746,Danang,Ngu Hanh Son,1.400321268
+747,Danang,Cam Le,0.90423973
+748,Danang,Thanh Khe,0.821081097
+749,Hanoi,Binh Thanh,1.249850764
+750,Danang,Thanh Khe,0.912675326
+751,Haiphong,Hai An,1.146096175
+752,Haiphong,Le Chan,1.14645009
+753,Hanoi,Go Vap,1.388039064
+754,Danang,Son Tra,1.098692402
+755,Danang,Thanh Khe,1.00215361
+756,Danang,Lien Chieu,0.638871326
+757,Can Tho,Cai Rang,0.615737607
+758,HCMC,District 6,0.654321565
+759,Can Tho,Binh Thuy,0.671848481
+760,HCMC,Nha Be,1.137877093
+761,Danang,Cam Le,1.24098125
+762,Danang,Cam Le,1.029991523
+763,Can Tho,Ninh Kieu,1.329017733
+764,Can Tho,O Mon,1.491263227
+765,HCMC,District 5,1.320012629
+766,Haiphong,Le Chan,1.194882374
+767,HCMC,District 1,1.032492699
+768,Can Tho,Thot Not,0.948853072
+769,Can Tho,Thot Not,0.584392381
+770,Hanoi,District 5,0.899368748
+771,Can Tho,Thot Not,1.410134637
+772,Hanoi,District 1,1.30802263
+773,Haiphong,Le Chan,0.716051365
+774,HCMC,Binh Tan,0.966607785
+775,HCMC,Tan Phu,1.316723203
+776,Hanoi,District 12,0.567384555
+777,HCMC,District 10,0.887392586
+778,Can Tho,Cai Rang,1.351841237
+779,Danang,Ngu Hanh Son,0.903897864
+780,Hanoi,District 11,0.577614645
+781,HCMC,District 2,1.042534369
+782,Hanoi,Thu Duc,1.361742495
+783,Hanoi,District 7,1.090285543
+784,Danang,Cam Le,0.726279108
+785,Can Tho,Thot Not,0.88423962
+786,Hanoi,Thu Duc,0.950123361
+787,HCMC,District 12,1.079266354
+788,Haiphong,Ngo Quyen,1.259351026
+789,Hanoi,Nha Be,0.598873618
+790,Hanoi,Tan Binh,1.389652033
+791,Danang,Ngu Hanh Son,0.512309703
+792,Can Tho,O Mon,0.870052335
+793,Haiphong,Hong Bang,0.52742031
+794,HCMC,District 10,0.892974225
+795,Haiphong,Hong Bang,1.025812599
+796,HCMC,Thu Duc,1.011681387
+797,Can Tho,Ninh Kieu,0.665628347
+798,HCMC,District 8,1.14574051
+799,Danang,Hai Chau,0.544778451
+800,Danang,Hai Chau,1.26190682
+801,Danang,Son Tra,1.446644434
+802,Danang,Lien Chieu,0.839768827
+803,Haiphong,Ngo Quyen,1.017239382
+804,Can Tho,Ninh Kieu,0.878910278
+805,HCMC,District 11,0.50671039
+806,HCMC,District 10,0.885874503
+807,Danang,Ngu Hanh Son,1.291720259
+808,Danang,Thanh Khe,1.095988842
+809,Hanoi,Go Vap,0.601259915
+810,Can Tho,Ninh Kieu,1.34713949
+811,Haiphong,Do Son,1.031085345
+812,HCMC,District 8,1.341723362
+813,Hanoi,Go Vap,1.080221519
+814,Hanoi,District 12,1.059688445
+815,HCMC,District 8,0.605259185
+816,Haiphong,Hong Bang,0.667359733
+817,Hanoi,District 4,1.472025256
+818,Hanoi,District 1,0.728486747
+819,Can Tho,O Mon,1.477452118
+820,Haiphong,Kien An,1.031912707
+821,Hanoi,Phu Nhuan,0.635789047
+822,Haiphong,Hong Bang,0.599302203
+823,HCMC,Phu Nhuan,0.708864071
+824,Danang,Hai Chau,1.42563733
+825,Hanoi,District 9,0.914150224
+826,Can Tho,Cai Rang,0.895434268
+827,HCMC,Thu Duc,0.813206261
+828,Haiphong,Duong Kinh,0.647061851
+829,HCMC,District 9,0.987851197
+830,Hanoi,District 1,0.630047783
+831,Haiphong,Duong Kinh,1.335480236
+832,Danang,Lien Chieu,0.870396986
+833,HCMC,Tan Binh,0.874803568
+834,Hanoi,District 9,0.974006428
+835,Can Tho,Binh Thuy,0.944127713
+836,Haiphong,Duong Kinh,1.494857973
+837,HCMC,District 11,1.045381121
+838,HCMC,District 4,0.588201704
+839,Danang,Cam Le,1.106877342
+840,Danang,Son Tra,0.651584293
+841,Can Tho,Thot Not,0.530937645
+842,Can Tho,Ninh Kieu,1.470742154
+843,Hanoi,District 6,1.273538892
+844,Hanoi,Binh Tan,1.480108992
+845,Can Tho,Cai Rang,0.977878448
+846,Can Tho,Thot Not,1.032257531
+847,Haiphong,Le Chan,0.668336956
+848,Danang,Lien Chieu,0.746907427
+849,Hanoi,District 9,1.338549215
+850,Danang,Cam Le,0.856185647
+851,Danang,Hai Chau,1.326814974
+852,Can Tho,Ninh Kieu,1.209013724
+853,Haiphong,Kien An,0.677170925
+854,HCMC,District 7,1.007446366
+855,Haiphong,Do Son,1.177387322
+856,Haiphong,Duong Kinh,0.735037215
+857,Danang,Hai Chau,1.330688511
+858,Haiphong,Kien An,1.044827658
+859,Hanoi,Binh Thanh,0.66524205
+860,Danang,Cam Le,1.082984426
+861,Hanoi,District 1,1.499713804
+862,HCMC,Go Vap,0.650521492
+863,Danang,Thanh Khe,1.31675693
+864,HCMC,District 3,0.707309003
+865,Danang,Lien Chieu,1.282388329
+866,Can Tho,Ninh Kieu,1.234577923
+867,Haiphong,Duong Kinh,0.800489386
+868,Can Tho,O Mon,0.825823118
+869,HCMC,District 8,1.292521392
+870,Haiphong,Le Chan,0.961445512
+871,Danang,Ngu Hanh Son,1.230818029
+872,Haiphong,Kien An,0.647984147
+873,Hanoi,District 2,1.352557782
+874,Haiphong,Hong Bang,1.210884717
+875,Hanoi,District 9,1.406942809
+876,Haiphong,Le Chan,0.632372379
+877,Hanoi,District 8,1.0930145
+878,HCMC,Phu Nhuan,1.099120585
+879,Can Tho,Ninh Kieu,0.853460741
+880,Danang,Thanh Khe,0.958466425
+881,Haiphong,Duong Kinh,0.537981563
+882,Can Tho,Thot Not,1.245860039
+883,Danang,Cam Le,1.049322479
+884,Danang,Thanh Khe,0.557741052
+885,Hanoi,District 5,1.180755893
+886,HCMC,Binh Thanh,0.966782077
+887,HCMC,District 12,0.534461259
+888,Can Tho,Cai Rang,1.469607727
+889,HCMC,Binh Thanh,1.449112143
+890,Haiphong,Hong Bang,1.012902416
+891,HCMC,Phu Nhuan,0.593672421
+892,Can Tho,O Mon,1.254621222
+893,HCMC,Tan Phu,0.9919311
+894,Haiphong,Kien An,0.802447478
+895,Hanoi,District 12,0.991418178
+896,Can Tho,Thot Not,1.022444145
+897,Hanoi,Tan Binh,1.062711699
+898,Hanoi,District 11,0.941223714
+899,Hanoi,Phu Nhuan,1.105755303
+900,Danang,Son Tra,1.418734711
+901,Danang,Thanh Khe,0.862268087
+902,Hanoi,District 4,1.225716463
+903,Can Tho,O Mon,1.394452557
+904,Haiphong,Le Chan,0.955979276
+905,Haiphong,Do Son,0.943455836
+906,HCMC,District 4,1.102116985
+907,Can Tho,Binh Thuy,1.091406759
+908,Danang,Hai Chau,1.306589342
+909,Hanoi,District 2,0.976483384
+910,HCMC,Tan Phu,1.49612295
+911,Haiphong,Do Son,0.559471569
+912,Danang,Cam Le,0.503167849
+913,Danang,Cam Le,1.140198312
+914,Hanoi,Tan Phu,0.798434912
+915,Haiphong,Do Son,0.740382389
+916,Can Tho,Thot Not,0.81189908
+917,Danang,Cam Le,0.756047565
+918,Hanoi,Phu Nhuan,0.53079005
+919,Can Tho,Binh Thuy,1.471533042
+920,Haiphong,Hong Bang,0.720745488
+921,Danang,Cam Le,1.234029763
+922,Can Tho,Thot Not,1.262596395
+923,Can Tho,O Mon,1.429257398
+924,Can Tho,O Mon,0.530549457
+925,Danang,Hai Chau,1.372048338
+926,Danang,Cam Le,1.027226181
+927,HCMC,District 7,1.13254411
+928,Haiphong,Duong Kinh,1.144470277
+929,Hanoi,District 10,1.319797805
+930,Can Tho,Thot Not,0.833407322
+931,HCMC,Tan Binh,1.23305119
+932,Hanoi,District 7,1.02857811
+933,HCMC,Go Vap,1.293394014
+934,Danang,Lien Chieu,1.490546033
+935,Can Tho,O Mon,0.700651017
+936,Hanoi,District 4,1.494648642
+937,Hanoi,Nha Be,0.589812154
+938,Hanoi,District 4,0.502317548
+939,Hanoi,District 7,0.544161936
+940,Hanoi,District 1,0.841782405
+941,HCMC,District 12,1.132906331
+942,Can Tho,Ninh Kieu,0.569029541
+943,Danang,Thanh Khe,0.505665815
+944,Danang,Cam Le,1.437091028
+945,Danang,Thanh Khe,1.321926636
+946,Danang,Son Tra,1.309183171
+947,HCMC,District 9,1.384424276
+948,Haiphong,Ngo Quyen,1.200034273
+949,Can Tho,Thot Not,0.60440413
+950,Hanoi,District 10,0.899100188
+951,Haiphong,Hong Bang,1.223149486
+952,Danang,Hai Chau,0.780334461
+953,Haiphong,Duong Kinh,1.187406364
+954,Can Tho,Binh Thuy,0.524498448
+955,Hanoi,District 4,0.806137341
+956,Hanoi,Thu Duc,1.049130336
+957,Can Tho,Ninh Kieu,1.13208983
+958,Can Tho,O Mon,1.077040664
+959,Danang,Cam Le,1.197756276
+960,Hanoi,District 10,0.506088748
+961,Haiphong,Hai An,0.6009412
+962,HCMC,Binh Tan,1.368944252
+963,HCMC,District 4,1.181748644
+964,Can Tho,Binh Thuy,0.612931643
+965,Danang,Cam Le,1.342074437
+966,HCMC,Thu Duc,0.742231218
+967,Hanoi,District 5,0.978259884
+968,Can Tho,Ninh Kieu,0.645196513
+969,Haiphong,Hai An,1.210110056
+970,Can Tho,Ninh Kieu,1.166854421
+971,Haiphong,Do Son,0.711112471
+972,Can Tho,Ninh Kieu,1.363400767
+973,Can Tho,Cai Rang,0.901306024
+974,Can Tho,Thot Not,0.792515091
+975,Haiphong,Hai An,0.652329589
+976,Haiphong,Duong Kinh,0.766168013
+977,Can Tho,Ninh Kieu,0.522026921
+978,HCMC,District 3,1.083257492
+979,Danang,Cam Le,1.342230746
+980,Danang,Lien Chieu,1.048980449
+981,Danang,Son Tra,0.719273962
+982,Haiphong,Hai An,0.533669178
+983,Haiphong,Hai An,0.714628073
+984,HCMC,Tan Binh,0.916121428
+985,Danang,Thanh Khe,1.259611429
+986,Danang,Ngu Hanh Son,0.687842853
+987,Can Tho,O Mon,1.219791453
+988,Haiphong,Hong Bang,1.366933468
+989,Danang,Hai Chau,0.953946848
+990,HCMC,District 10,1.321431992
+991,HCMC,District 7,1.054657348
+992,Danang,Thanh Khe,1.137090837
+993,Haiphong,Ngo Quyen,1.02627846
+994,HCMC,District 11,0.963172717
+995,Can Tho,O Mon,0.734653442
+996,HCMC,Tan Phu,0.803194059
+997,Hanoi,Binh Tan,0.789970119
+998,Hanoi,District 4,1.063288931
+999,Haiphong,Hai An,0.619953693
+1000,Danang,Lien Chieu,1.416791691
